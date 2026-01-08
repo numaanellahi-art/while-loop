@@ -1,0 +1,22 @@
+While True:
+n1=int (input("enter the first number:-"'))
+n2=int (input("enter the second number:-))
+ operator=input("choose operator +,-,/,*,%")
+
+if operator=="+":
+    add= n1+n2
+    print("addition",add)
+elif operator=="-":
+    sub=n1-n2
+    print("subtraction",sub)
+elif operator=="/":
+    div=n1/n2
+    print("division",div)
+elif operator=="*":
+    mul=n1*n2
+    print("multipliaction",mul)
+elif operator=="%":
+    mod=n1%n2
+    print("modulus",mod)
+
+
